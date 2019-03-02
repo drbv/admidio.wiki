@@ -42,3 +42,8 @@ Admidio-Konfiguration anpassen:
 cp config_example.php config.php
 cp adm_program/system/drbv_database_example.php adm_program/system/drbv_database.php
 ```
+
+```
+sudo su
+cat <(echo "SET FOREIGN_KEY_CHECKS=0;") * | mysql -u root
+```
