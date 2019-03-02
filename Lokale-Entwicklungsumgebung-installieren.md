@@ -2,6 +2,8 @@ Ziel ist die installation einer lokalen Entwicklngsumgebung.
 
 # Ubuntu 18.04
 
+## Software installieren
+
 Zuerste werden die notwendingen Pakte installiert:
 * MySQL
 * Apache
@@ -13,6 +15,8 @@ sudo phpenmod mysqli
 sudo service apache2 restart
 ```
 
+## Datenbank konfigurieren
+
 Als nächstes sichern wir unsere MySQL-Datenbank ab und erstellen ein Passwort. Dazu gibt es bereits ein fertiges Script:
 
 ```
@@ -23,6 +27,8 @@ Antworte bei alles Fragen mit Ja und vergebe ein vernünftiges Passwort, welches
 
 Als nächstes installiern wir die admidio resourcen vom GitHub Repository im Verzeichnis `/var/www/html`:
 
+## Quellcode auschecken
+
 ```
 chown dein_benutzername:dein_benutzername /var/www/html
 cd /var/www/html
@@ -30,6 +36,7 @@ sudo rm index.html
 git clone ...
 ```
 
+## Admidio Konfigurieren
 Admidio-Konfiguration anpassen:
 ```
 cp config_example.php config.php
